@@ -117,3 +117,4 @@ GeoPulse development follows these stages:
 
 Each stage is developed and tested incrementally to improve the reliability and accuracy of the platform 
 
+
